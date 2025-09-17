@@ -1,5 +1,3 @@
-"use client"
-
 import { useState } from "react"
 import Login from "./components/JSX/Login"
 import Sidebar from "./components/JSX/Sidebar"

@@ -1,5 +1,3 @@
-"use client"
-
 import { useState } from "react"
 import apiService from "../../services/api"
 import "../CSS/Login.css"

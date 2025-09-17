@@ -1,5 +1,3 @@
-"use client"
-
 import { useState, useEffect } from "react"
 import apiService from "../../services/api"
 import "../CSS/Reports.css"
@@ -282,7 +280,6 @@ const Reports = () => {
         )}
       </div>
 
-      {/* Summary Cards */}
       <div className="summary-cards">
         <div className="summary-card">
           <div className="summary-header">

@@ -1,4 +1,3 @@
-"use client"
 import "../CSS/Sidebar.css"
 
 const Sidebar = ({ activeSection, setActiveSection, onLogout, username }) => {

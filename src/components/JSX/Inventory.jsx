@@ -1,5 +1,3 @@
-"use client"
-
 import { useState, useEffect } from "react"
 import apiService from "../../services/api"
 import "../CSS/Inventory.css"
@@ -113,7 +111,6 @@ const Inventory = () => {
         <p>Gerencie entradas e saídas do estoque</p>
       </div>
 
-      {/* Summary Cards */}
       <div className="summary-grid">
         <div className="summary-card">
           <div className="card-header">
@@ -223,7 +220,6 @@ const Inventory = () => {
         </div>
       </div>
 
-      {/* Movement Dialog */}
       {isDialogOpen && (
         <div className="dialog-overlay" onClick={() => setIsDialogOpen(false)}>
           <div className="dialog-content" onClick={(e) => e.stopPropagation()}>

@@ -184,7 +184,6 @@
   border-top: 1px solid #e5e7eb;
 }
 
-/* Modal Styles */
 .modal-overlay {
   position: fixed;
   top: 0;
@@ -277,7 +276,6 @@
   margin-top: 24px;
 }
 
-/* Button Styles */
 .btn {
   padding: 8px 16px;
   border-radius: 6px;
@@ -330,7 +328,6 @@
   font-size: 12px;
 }
 
-/* Alert Styles */
 .alert {
   padding: 12px 16px;
   border-radius: 6px;
@@ -350,7 +347,6 @@
   border: 1px solid #fecaca;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .suppliers-header {
     flex-direction: column;

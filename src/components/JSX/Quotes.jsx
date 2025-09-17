@@ -1,5 +1,3 @@
-"use client"
-
 import { useState, useEffect } from "react"
 import apiService from "../../services/api"
 import "../CSS/Quotes.css"
@@ -107,7 +105,6 @@ const Quotes = () => {
         </button>
       </div>
 
-      {/* Summary Cards */}
       <div className="summary-cards">
         <div className="card">
           <div className="card-header">
@@ -179,7 +176,6 @@ const Quotes = () => {
         </div>
       </div>
 
-      {/* Modal */}
       {isModalOpen && (
         <div className="modal-overlay" onClick={() => setIsModalOpen(false)}>
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>

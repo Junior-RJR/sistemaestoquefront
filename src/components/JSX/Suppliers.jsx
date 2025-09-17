@@ -1,5 +1,3 @@
-"use client"
-
 import { useState, useEffect } from "react"
 import apiService from "../../services/api"
 import "../CSS/Suppliers.css"
@@ -221,7 +219,6 @@ const Suppliers = () => {
         </div>
       </div>
 
-      {/* Supplier Cards Grid */}
       {filteredSuppliers.length > 0 && (
         <div className="suppliers-grid">
           {filteredSuppliers.slice(0, 6).map((supplier) => (
@@ -265,7 +262,6 @@ const Suppliers = () => {
         </div>
       )}
 
-      {/* Modal */}
       {isModalOpen && (
         <div className="modal-overlay" onClick={() => setIsModalOpen(false)}>
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>
@@ -353,7 +349,6 @@ const Suppliers = () => {
         </div>
       )}
 
-      {/* Messages */}
       {message && <div className="alert alert-success">{message}</div>}
 
       {error && <div className="alert alert-error">{error}</div>}

@@ -276,7 +276,6 @@
   color: #6b7280;
 }
 
-/* Dialog Styles */
 .dialog-overlay {
   position: fixed;
   top: 0;
@@ -381,7 +380,6 @@
   margin-top: 8px;
 }
 
-/* Alert Styles */
 .alert {
   position: fixed;
   top: 20px;
@@ -405,7 +403,6 @@
   border: 1px solid #fecaca;
 }
 
-/* Loading States */
 .loading-state {
   padding: 48px;
   display: flex;
